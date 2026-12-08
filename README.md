@@ -1,6 +1,6 @@
 ## 1
 
-![](screenshots/dockercompose.png)
+![](screenshots/docker-compose-ps.png)
 
 ![](screenshots/jenkins.png)
 
@@ -23,3 +23,4 @@
 ## 5
 
 ![](screenshots/nexus3sucsess.png)
+
