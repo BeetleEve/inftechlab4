@@ -1,10 +1,8 @@
 ## 1
 
-[docker-compose.yaml](docker-compose.yaml) · [Dockerfile.jenkins](Dockerfile.jenkins)
+[docker-compose.yaml](docker-compose.yaml)
 
 ![](screenshots/docker-compose-ps.png)
-
-![](screenshots/jenkins.png)
 
 ## 2
 
@@ -16,13 +14,9 @@
 
 ![](screenshots/gitlab-pipelines.png)
 
-![](screenshots/testsuccesss.png)
-
 ![](screenshots/pipelineoverview.png)
 
 ## 4
-
-[sonar-project.properties](sonar-project.properties)
 
 ![](screenshots/analisys.png)
 
