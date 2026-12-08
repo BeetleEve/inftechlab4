@@ -1,6 +1,6 @@
 ## 1
 
-[docker-compose.yaml](docker-compose.yaml)
+[docker-compose.yaml](docker-compose.yaml) · [Dockerfile.jenkins](Dockerfile.jenkins)
 
 ![](screenshots/docker-compose-ps.png)
 
@@ -12,6 +12,8 @@
 
 ## 3
 
+[.gitlab-ci.yml](.gitlab-ci.yml) · [Jenkinsfile](Jenkinsfile)
+
 ![](screenshots/gitlab-pipelines.png)
 
 ![](screenshots/testsuccesss.png)
@@ -20,9 +22,13 @@
 
 ## 4
 
+[sonar-project.properties](sonar-project.properties) · [Jenkinsfile](Jenkinsfile)
+
 ![](screenshots/analisys.png)
 
 ## 5
+
+[Dockerfile](Dockerfile) · [Jenkinsfile](Jenkinsfile)
 
 ![](screenshots/nexus3sucsess.png)
 
