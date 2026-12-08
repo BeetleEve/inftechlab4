@@ -22,13 +22,13 @@
 
 ## 4
 
-[sonar-project.properties](sonar-project.properties) · [Jenkinsfile](Jenkinsfile)
+[sonar-project.properties](sonar-project.properties)
 
 ![](screenshots/analisys.png)
 
 ## 5
 
-[Dockerfile](Dockerfile) · [Jenkinsfile](Jenkinsfile)
+[Dockerfile](Dockerfile)
 
 ![](screenshots/nexus3sucsess.png)
 
